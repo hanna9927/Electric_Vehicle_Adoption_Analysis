@@ -60,17 +60,8 @@ Data loading → Data understanding → Data cleaning → Feature engineering �
 - Some groups are small (for example model year 2027 has 1,040 records).
 - The analysis is descriptive: it shows patterns, not causes.
 
-## 📊 What Is Inside the EDA
 
-20 scenarios (14 core and 6 extra), each with analysis code without charts, a simple-English explanation, a short finding, and one chart.
 
-| Level | Scenarios |
-| --- | --- |
-| Univariate | 1 to 5, 15, 16 |
-| Bivariate | 6 to 10, 17, 18 |
-| Multivariate | 11 to 14, 19, 20 |
-
-Charts: 7 Matplotlib, 7 Seaborn and 6 Plotly (20 in total).
 
 ## 🛠️ Tech Stack
 
@@ -88,8 +79,11 @@ ev-adoption-washington-analysis/
 ```
 
 ## ▶️ How to Run
+1. Clone the repository
 
-1. Download the project folder.
+   git clone https://github.com/<Electric_Vehicle_Adoption_Analysis.git
+   cd ev-adoption-washington-analysis
+https://github.com/hanna9927//tree/main
 2. Install the dependencies:
 
    ```
