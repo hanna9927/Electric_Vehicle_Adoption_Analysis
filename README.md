@@ -71,9 +71,8 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Plotly · Jupyter Notebook
 
 ```
 ev-adoption-washington-analysis/
-├── export(3).csv                              # DOL Electric Vehicle Population Data
-├── Electric_Vehicle_Adoption_Analysis.ipynb   # Phases 1 and 2: problem, data loading, cleaning
-├── Task3_EDA_20_Scenarios_with_Charts.ipynb   # Phase 3: EDA with 20 scenarios and 20 charts
+├── Electric_Vehicle_Population_Data_raw.csv   # DOL Electric Vehicle Population Data
+├── Electric_Vehicle_Adoption_Analysis.ipynb   # Phases 1 and 2  3: problem, data loading, cleaning,EDA with 20 scenarios and 20 charts
 ├── SRS_EV_Adoption_Analysis.pdf               # Software Requirements Specification
 └── README.md
 ```
@@ -83,15 +82,15 @@ ev-adoption-washington-analysis/
 
    git clone https://github.com/<Electric_Vehicle_Adoption_Analysis.git
    cd ev-adoption-washington-analysis
-https://github.com/hanna9927//tree/main
+
 2. Install the dependencies:
 
    ```
    pip install -r requirements.txt
    ```
 
-3. Download the Electric Vehicle Population Data from the Washington State Open Data Portal (provided by the DOL) and save it as `export(3).csv`, or use the file included with the project.
-4. Open the notebooks in Jupyter and run all cells from top to bottom: first `Electric_Vehicle_Adoption_Analysis.ipynb`, then `Task3_EDA_20_Scenarios_with_Charts.ipynb`.
+3. Download the Electric Vehicle Population Data from the Washington State Open Data Portal (provided by the DOL) and save it as `export(2).csv`, or use the file included with the project.
+4. Open the notebooks in Jupyter and run all cells from top to bottom: first `Electric_Vehicle_Adoption_Analysis.ipynb`, 
 
 > The notebooks read the CSV with `pd.read_csv(...)`. Update the file path in the loading cell if your folder layout differs. The EDA notebook expects the cleaned file saved at the end of the first notebook.
 
